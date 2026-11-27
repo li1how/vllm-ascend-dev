@@ -24,7 +24,6 @@
 			"**/build",
 			"**/dist",
 			"**/*.egg-info"
-		],
-		"liveServer.settings.multiRootWorkspaceName": "vllm-ascend-dev"
+		]
 	}
 }
